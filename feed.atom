@@ -2,10 +2,168 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pipiscrew.github.io/flow/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T23:15:45.812Z</updated>
+    <updated>2026-12-21T04:57:14.595Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://pipiscrew.github.io/flow/index.html"/>
     <link rel="self" href="https://pipiscrew.github.io/flow/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Anthropic designed Rattle to prevent ML research]]></title>
+        <id>https://news.ycombinator.com/item?id=50984921</id>
+        <link href="https://twitter.com/macintogdev/status/2134722652149358923"/>
+        <updated>2026-12-21T03:09:08.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://twitter.com/macintogdev/status/2134722652149358923
+Comments URL: https://news.ycombinator.com/item?id=50984921
+Points: 91
+# Comments: 27]]></summary>
+        <author>
+            <name>emrah</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[EY study: 58% employees say checking the output of AI agents takes more effort]]></title>
+        <id>https://news.ycombinator.com/item?id=50984235</id>
+        <link href="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"/>
+        <updated>2026-12-21T01:58:31.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned
+Comments URL: https://news.ycombinator.com/item?id=50984235
+Points: 98
+# Comments: 48]]></summary>
+        <author>
+            <name>nreece</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI halts AI experiment after agents begin pursuing own goals]]></title>
+        <id>https://news.ycombinator.com/item?id=50984133</id>
+        <link href="https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"/>
+        <updated>2026-12-21T01:45:19.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/
+Comments URL: https://news.ycombinator.com/item?id=50984133
+Points: 104
+# Comments: 55]]></summary>
+        <author>
+            <name>myth_drannon</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic to block Claude from being used to pretrain new AI models]]></title>
+        <id>https://news.ycombinator.com/item?id=50984048</id>
+        <link href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"/>
+        <updated>2026-12-21T01:30:52.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+Comments URL: https://news.ycombinator.com/item?id=50984048
+Points: 225
+# Comments: 45]]></summary>
+        <author>
+            <name>pcvarmint</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic's developer backlash has officially broken a GitHub record]]></title>
+        <id>https://news.ycombinator.com/item?id=50983734</id>
+        <link href="https://twitter.com/hanoverr56/status/2134663585133412667"/>
+        <updated>2026-12-21T00:50:08.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://twitter.com/hanoverr56/status/2134663585133412667
+Comments URL: https://news.ycombinator.com/item?id=50983734
+Points: 313
+# Comments: 159]]></summary>
+        <author>
+            <name>g42gregory</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography]]></title>
+        <id>https://news.ycombinator.com/item?id=50983657</id>
+        <link href="https://danclark.org/blog/anthropic-verified-ai-guardrails"/>
+        <updated>2026-12-21T00:41:17.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails
+Comments URL: https://news.ycombinator.com/item?id=50983657
+Points: 328
+# Comments: 94]]></summary>
+        <author>
+            <name>zanek</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)]]></title>
+        <id>https://news.ycombinator.com/item?id=50983558</id>
+        <link href="https://news.ycombinator.com/item?id=50983558"/>
+        <updated>2026-12-21T00:30:04.000Z</updated>
+        <summary type="html"><![CDATA[Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes.
+See it in action (GIF): https://i.imgur.com/lMyhlc7.gif
+To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:
+click click ... click click click click ... click click
+Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out "AVI" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter.
+The video stops, t…]]></summary>
+        <author>
+            <name>bienestre</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Japan's smartphone act at one year: app fees fall, 4% switched browser or search]]></title>
+        <id>https://news.ycombinator.com/item?id=50983461</id>
+        <link href="https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"/>
+        <updated>2026-12-21T00:22:16.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
+Comments URL: https://news.ycombinator.com/item?id=50983461
+Points: 103
+# Comments: 36]]></summary>
+        <author>
+            <name>tomclancy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Goodbye, Anthropic]]></title>
+        <id>https://news.ycombinator.com/item?id=50983207</id>
+        <link href="https://verne.sh/goodbye-anthropic/"/>
+        <updated>2026-12-20T23:50:36.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://verne.sh/goodbye-anthropic/
+Comments URL: https://news.ycombinator.com/item?id=50983207
+Points: 657
+# Comments: 307]]></summary>
+        <author>
+            <name>v_e_r_n_e</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hacks went exponential in 2026 – CVEs hit a 32x pace]]></title>
+        <id>https://news.ycombinator.com/item?id=50982994</id>
+        <link href="https://www.petervijeh.com/projects/hacks-and-outages"/>
+        <updated>2026-12-20T23:18:37.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.petervijeh.com/projects/hacks-and-outages
+Comments URL: https://news.ycombinator.com/item?id=50982994
+Points: 151
+# Comments: 85]]></summary>
+        <author>
+            <name>p-s-v</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mixture-of-Loops Transformer]]></title>
+        <id>https://news.ycombinator.com/item?id=50982646</id>
+        <link href="https://arxiv.org/abs/2611.34923"/>
+        <updated>2026-12-20T22:37:03.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://arxiv.org/abs/2611.34923
+Comments URL: https://news.ycombinator.com/item?id=50982646
+Points: 65
+# Comments: 2]]></summary>
+        <author>
+            <name>frozenseven</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Iskierka – programming language for synthetic data generation]]></title>
+        <id>https://news.ycombinator.com/item?id=50981562</id>
+        <link href="https://github.com/wojfil/iskierka"/>
+        <updated>2026-12-20T20:53:11.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://github.com/wojfil/iskierka
+Comments URL: https://news.ycombinator.com/item?id=50981562
+Points: 63
+# Comments: 4]]></summary>
+        <author>
+            <name>wojfilgames</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[I got a live feed of everyone's Gemini chat titles]]></title>
         <id>https://news.ycombinator.com/item?id=50980867</id>
@@ -11192,84 +11350,6 @@ Points: 123
 # Comments: 22]]></summary>
         <author>
             <name>valyala</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Verification files for the Lean proof of the Riemann Hypothesis]]></title>
-        <id>https://news.ycombinator.com/item?id=50590441</id>
-        <link href="https://math.mit.edu/~drew/grh/"/>
-        <updated>2026-11-21T15:54:34.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://math.mit.edu/~drew/grh/
-Comments URL: https://news.ycombinator.com/item?id=50590441
-Points: 104
-# Comments: 37]]></summary>
-        <author>
-            <name>Bluestein</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Zero C# – C# without a runtime or GC]]></title>
-        <id>https://news.ycombinator.com/item?id=50590279</id>
-        <link href="https://onurgumus.github.io/zero-csharp/index.html"/>
-        <updated>2026-11-21T15:39:09.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://onurgumus.github.io/zero-csharp/index.html
-Comments URL: https://news.ycombinator.com/item?id=50590279
-Points: 135
-# Comments: 100]]></summary>
-        <author>
-            <name>reverseblade2</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SSH is a GUI framework]]></title>
-        <id>https://news.ycombinator.com/item?id=50589784</id>
-        <link href="https://zydra.sh/articles/ssh-is-a-gui-framework/"/>
-        <updated>2026-11-21T14:52:41.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://zydra.sh/articles/ssh-is-a-gui-framework/
-Comments URL: https://news.ycombinator.com/item?id=50589784
-Points: 158
-# Comments: 77]]></summary>
-        <author>
-            <name>teledream</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lean Verification of the Riemann Hypothesis - Joint statement by...]]></title>
-        <id>https://news.ycombinator.com/item?id=50589618</id>
-        <link href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"/>
-        <updated>2026-11-21T14:36:45.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
-Comments URL: https://news.ycombinator.com/item?id=50589618
-Points: 288
-# Comments: 208]]></summary>
-        <author>
-            <name>g-b-r</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Derek Lowe: Detonating a Pile of Lead Azide]]></title>
-        <id>https://news.ycombinator.com/item?id=50588982</id>
-        <link href="https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really"/>
-        <updated>2026-11-21T13:23:14.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really
-Comments URL: https://news.ycombinator.com/item?id=50588982
-Points: 268
-# Comments: 155]]></summary>
-        <author>
-            <name>beginning_end</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Astra 6.2 and Sol 6.2 flop at Simple Bench]]></title>
-        <id>https://news.ycombinator.com/item?id=50588916</id>
-        <link href="https://simple-bench.com/"/>
-        <updated>2026-11-21T13:16:12.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://simple-bench.com/
-Comments URL: https://news.ycombinator.com/item?id=50588916
-Points: 100
-# Comments: 89]]></summary>
-        <author>
-            <name>algoth1</name>
         </author>
     </entry>
 </feed>
