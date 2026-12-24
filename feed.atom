@@ -2,10 +2,109 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pipiscrew.github.io/flow/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-23T19:51:33.176Z</updated>
+    <updated>2026-12-24T00:06:43.592Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://pipiscrew.github.io/flow/index.html"/>
     <link rel="self" href="https://pipiscrew.github.io/flow/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Paged Out Issue #10 [pdf]]]></title>
+        <id>https://news.ycombinator.com/item?id=51028780</id>
+        <link href="https://pagedout.institute/download/PagedOut_010.pdf"/>
+        <updated>2026-12-23T20:57:30.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://pagedout.institute/download/PagedOut_010.pdf
+Comments URL: https://news.ycombinator.com/item?id=51028780
+Points: 103
+# Comments: 10]]></summary>
+        <author>
+            <name>todsacerdoti</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Books where one page holds what took you years to learn?]]></title>
+        <id>https://news.ycombinator.com/item?id=51028704</id>
+        <link href="https://news.ycombinator.com/item?id=51028704"/>
+        <updated>2026-12-23T20:49:18.000Z</updated>
+        <summary type="html"><![CDATA[I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out.
+It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it.
+Comments URL: https://news.ycombinator.com/item?id=51028704
+Points: 125
+# Comments: 124]]></summary>
+        <author>
+            <name>yoda7marinated</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)]]></title>
+        <id>https://news.ycombinator.com/item?id=51028154</id>
+        <link href="http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"/>
+        <updated>2026-12-23T20:02:11.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html
+Comments URL: https://news.ycombinator.com/item?id=51028154
+Points: 112
+# Comments: 29]]></summary>
+        <author>
+            <name>hasheddan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Firecracker vs. GVisor for AI Agent Sandboxes]]></title>
+        <id>https://news.ycombinator.com/item?id=51028083</id>
+        <link href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"/>
+        <updated>2026-12-23T19:56:25.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
+Comments URL: https://news.ycombinator.com/item?id=51028083
+Points: 95
+# Comments: 51]]></summary>
+        <author>
+            <name>rtam07</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tell HN: OpenAI is nerfing their models too, even with Daybreak]]></title>
+        <id>https://news.ycombinator.com/item?id=51027707</id>
+        <link href="https://news.ycombinator.com/item?id=51027707"/>
+        <updated>2026-12-23T19:26:21.000Z</updated>
+        <summary type="html"><![CDATA[Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/
+Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is.
+Even with Daybreak enabled, 6.1-Sol refused to break the XOR "encryption" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6
+To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:
+>I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.
+I interrogated the model a bit, and it summed up the situation nicely:
+>I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis.
+I'm so fucking tired of this shit.  Download your abliterated models before the billionaires make them illegal.
+Comments URL: https://news.ycombinator.com/item?id=51027707
+Points: 314
+# Comments: 138]]></summary>
+        <author>
+            <name>stackghost</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Technobenedictine Way]]></title>
+        <id>https://news.ycombinator.com/item?id=51027650</id>
+        <link href="https://longnow.org/ideas/digital-monasticism-benedict-john-last/"/>
+        <updated>2026-12-23T19:21:30.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/
+Comments URL: https://news.ycombinator.com/item?id=51027650
+Points: 55
+# Comments: 20]]></summary>
+        <author>
+            <name>magoghm</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What happened to SkyMall's IP addresses?]]></title>
+        <id>https://news.ycombinator.com/item?id=51026488</id>
+        <link href="https://quin.fyi/posts/skymall.html"/>
+        <updated>2026-12-23T17:58:39.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://quin.fyi/posts/skymall.html
+Comments URL: https://news.ycombinator.com/item?id=51026488
+Points: 108
+# Comments: 32]]></summary>
+        <author>
+            <name>todsacerdoti</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Show HN: Tracking HN sentiment on AI labs and their models]]></title>
         <id>https://news.ycombinator.com/item?id=51026332</id>
@@ -17,6 +116,19 @@ Points: 121
 # Comments: 48]]></summary>
         <author>
             <name>hubraumhugo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inference engineering for decision models]]></title>
+        <id>https://news.ycombinator.com/item?id=51025904</id>
+        <link href="https://www.baseten.co/blog/inference-engineering-for-decision-models/"/>
+        <updated>2026-12-23T17:15:15.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/
+Comments URL: https://news.ycombinator.com/item?id=51025904
+Points: 97
+# Comments: 9]]></summary>
+        <author>
+            <name>philipkiely</name>
         </author>
     </entry>
     <entry>
@@ -43,6 +155,19 @@ Points: 179
 # Comments: 83]]></summary>
         <author>
             <name>solaarphunk</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is technological stagnation behind construction's poor productivity?]]></title>
+        <id>https://news.ycombinator.com/item?id=51023871</id>
+        <link href="https://www.construction-physics.com/p/is-technological-stagnation-behind"/>
+        <updated>2026-12-23T14:52:28.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.construction-physics.com/p/is-technological-stagnation-behind
+Comments URL: https://news.ycombinator.com/item?id=51023871
+Points: 84
+# Comments: 127]]></summary>
+        <author>
+            <name>crescit_eundo</name>
         </author>
     </entry>
     <entry>
@@ -401,6 +526,22 @@ Points: 263
 # Comments: 69]]></summary>
         <author>
             <name>colingauvin</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Dardo, a super fast open source Rust reimplementation of Skydive]]></title>
+        <id>https://news.ycombinator.com/item?id=51011192</id>
+        <link href="https://github.com/manurueda/dardo"/>
+        <updated>2026-12-22T18:44:32.000Z</updated>
+        <summary type="html"><![CDATA[Dardo is an open-source Mac agent that you control by talking. Speech recognition runs on a local model; the thinking is done by your Claude or ChatGPT plan, an API key, or your own model.
+It is an independent Rust rewrite of Freefall by Walid Boulanouar. MIT licensed, 32 MB app, plus a 481 MB speech model.
+Caveats: it needs Apple silicon and macOS 14+, and I have only tested it on one Mac (M3 Max, macOS 27).
+Feedback is welcome, especially from other Mac setups.
+Comments URL: https://news.ycombinator.com/item?id=51011192
+Points: 58
+# Comments: 21]]></summary>
+        <author>
+            <name>manurueda</name>
         </author>
     </entry>
     <entry>
@@ -11681,71 +11822,6 @@ Points: 85
 # Comments: 20]]></summary>
         <author>
             <name>joexov</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Worshipping at the altar of Brendan Gregg]]></title>
-        <id>https://news.ycombinator.com/item?id=50626413</id>
-        <link href="https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg"/>
-        <updated>2026-11-24T10:50:14.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg
-Comments URL: https://news.ycombinator.com/item?id=50626413
-Points: 163
-# Comments: 26]]></summary>
-        <author>
-            <name>kqr</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Just a Few Bugs]]></title>
-        <id>https://news.ycombinator.com/item?id=50625953</id>
-        <link href="https://www.justafewbugs.xyz/"/>
-        <updated>2026-11-24T09:47:59.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.justafewbugs.xyz/
-Comments URL: https://news.ycombinator.com/item?id=50625953
-Points: 104
-# Comments: 35]]></summary>
-        <author>
-            <name>jjjegly</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pinocchio at 200: a tale of hunger, greed and Italy's culinary history]]></title>
-        <id>https://news.ycombinator.com/item?id=50625654</id>
-        <link href="https://www.repubblica.it/en/europe/food-travel/2026/11/24/news/carlo_collodi_pinocchio_pellegrino_artusi_italian_literature-425744069/"/>
-        <updated>2026-11-24T09:06:47.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.repubblica.it/en/europe/food-travel/2026/11/24/news/carlo_collodi_pinocchio_pellegrino_artusi_italian_literature-425744069/
-Comments URL: https://news.ycombinator.com/item?id=50625654
-Points: 65
-# Comments: 11]]></summary>
-        <author>
-            <name>simonebrunozzi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quad9 pulled their DNS service from France]]></title>
-        <id>https://news.ycombinator.com/item?id=50625384</id>
-        <link href="https://quad9.net/news/blog/quad9-service-deactivation-in-france/"/>
-        <updated>2026-11-24T08:33:14.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://quad9.net/news/blog/quad9-service-deactivation-in-france/
-Comments URL: https://news.ycombinator.com/item?id=50625384
-Points: 181
-# Comments: 83]]></summary>
-        <author>
-            <name>farrokhi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gödel Enigma]]></title>
-        <id>https://news.ycombinator.com/item?id=50625265</id>
-        <link href="https://www.helsinki.fi/en/researchgroups/godel-enigma/research/project-description"/>
-        <updated>2026-11-24T08:16:02.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.helsinki.fi/en/researchgroups/godel-enigma/research/project-description
-Comments URL: https://news.ycombinator.com/item?id=50625265
-Points: 86
-# Comments: 27]]></summary>
-        <author>
-            <name>benbreen</name>
         </author>
     </entry>
 </feed>

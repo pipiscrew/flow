@@ -6,6 +6,76 @@
       "siteUrl": "https://news.ycombinator.com/",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51028780",
+          "author": "todsacerdoti",
+          "description": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf\nComments URL: https://news.ycombinator.com/item?id=51028780\nPoints: 103\n# Comments: 10",
+          "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+          "publishedOn": "2026-12-23T20:57:30.000Z",
+          "wordCount": 759181,
+          "title": "Paged Out Issue #10 [pdf]",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51028704",
+          "author": "yoda7marinated",
+          "description": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out.\nIt doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it.\nComments URL: https://news.ycombinator.com/item?id=51028704\nPoints: 125\n# Comments: 124",
+          "link": "https://news.ycombinator.com/item?id=51028704",
+          "publishedOn": "2026-12-23T20:49:18.000Z",
+          "wordCount": 8395,
+          "title": "Ask HN: Books where one page holds what took you years to learn?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51028154",
+          "author": "hasheddan",
+          "description": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html\nComments URL: https://news.ycombinator.com/item?id=51028154\nPoints: 112\n# Comments: 29",
+          "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+          "publishedOn": "2026-12-23T20:02:11.000Z",
+          "wordCount": 8243,
+          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+          "imageUrl": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vbXvDHzVCqoaphUWgzrvC6q8R1oZXuo3IHo1svpYeZqmEF4qsCuuS9OktcAZr6pTUiJzMpMFG8yp-uj_JKKHlwXO1b2fs5SXOpmjRF-gmcus8X3rfVVA=w1200-h630-p-k-no-nu"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51028083",
+          "author": "rtam07",
+          "description": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\nComments URL: https://news.ycombinator.com/item?id=51028083\nPoints: 95\n# Comments: 51",
+          "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "publishedOn": "2026-12-23T19:56:25.000Z",
+          "wordCount": 13139,
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "imageUrl": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51027707",
+          "author": "stackghost",
+          "description": "Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/\nSeparately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is.\nEven with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6\nTo test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:\n>I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.\nI interrogated the model a bit, and it summed up the situation nicely:\n>I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis.\nI'm so fucking tired of this shit.  Download your abliterated models before the billionaires make them illegal.\nComments URL: https://news.ycombinator.com/item?id=51027707\nPoints: 314\n# Comments: 138",
+          "link": "https://news.ycombinator.com/item?id=51027707",
+          "publishedOn": "2026-12-23T19:26:21.000Z",
+          "wordCount": 7978,
+          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51027650",
+          "author": "magoghm",
+          "description": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/\nComments URL: https://news.ycombinator.com/item?id=51027650\nPoints: 55\n# Comments: 20",
+          "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+          "publishedOn": "2026-12-23T19:21:30.000Z",
+          "wordCount": 3544,
+          "title": "The Technobenedictine Way",
+          "imageUrl": "https://static.longnow.org/2026/10/JR_Herbert_Laborare.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51026488",
+          "author": "todsacerdoti",
+          "description": "Article URL: https://quin.fyi/posts/skymall.html\nComments URL: https://news.ycombinator.com/item?id=51026488\nPoints: 108\n# Comments: 32",
+          "link": "https://quin.fyi/posts/skymall.html",
+          "publishedOn": "2026-12-23T17:58:39.000Z",
+          "wordCount": 1017,
+          "title": "What happened to SkyMall's IP addresses?",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51026332",
           "author": "hubraumhugo",
           "description": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/\nComments URL: https://news.ycombinator.com/item?id=51026332\nPoints: 121\n# Comments: 48",
@@ -14,6 +84,16 @@
           "wordCount": 5291,
           "title": "Show HN: Tracking HN sentiment on AI labs and their models",
           "imageUrl": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51025904",
+          "author": "philipkiely",
+          "description": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/\nComments URL: https://news.ycombinator.com/item?id=51025904\nPoints: 97\n# Comments: 9",
+          "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+          "publishedOn": "2026-12-23T17:15:15.000Z",
+          "wordCount": 13005,
+          "title": "Inference engineering for decision models",
+          "imageUrl": "https://www.datocms-assets.com/104802/1798044509-title-with-art-blog-1600x840-1.png?auto=format&w=1600"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51025885",
@@ -34,6 +114,16 @@
           "wordCount": 6602,
           "title": "Beating optimized CUDA with ordinary Rust",
           "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51023871",
+          "author": "crescit_eundo",
+          "description": "Article URL: https://www.construction-physics.com/p/is-technological-stagnation-behind\nComments URL: https://news.ycombinator.com/item?id=51023871\nPoints: 84\n# Comments: 127",
+          "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+          "publishedOn": "2026-12-23T14:52:28.000Z",
+          "wordCount": 13008,
+          "title": "Is technological stagnation behind construction's poor productivity?",
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!kfWY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4076!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a2eac9-e807-4e75-9589-34d2481b6ce7_2048x1675.png"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51023153",
@@ -304,6 +394,16 @@
           "wordCount": 2392,
           "title": "I do not consent to be governed by AI corporations",
           "imageUrl": "https://bearblog.dev/static/og-image.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51011192",
+          "author": "manurueda",
+          "description": "Dardo is an open-source Mac agent that you control by talking. Speech recognition runs on a local model; the thinking is done by your Claude or ChatGPT plan, an API key, or your own model.\nIt is an independent Rust rewrite of Freefall by Walid Boulanouar. MIT licensed, 32 MB app, plus a 481 MB speech model.\nCaveats: it needs Apple silicon and macOS 14+, and I have only tested it on one Mac (M3 Max, macOS 27).\nFeedback is welcome, especially from other Mac setups.\nComments URL: https://news.ycombinator.com/item?id=51011192\nPoints: 58\n# Comments: 21",
+          "link": "https://github.com/manurueda/dardo",
+          "publishedOn": "2026-12-22T18:44:32.000Z",
+          "wordCount": 7653,
+          "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+          "imageUrl": "https://opengraph.githubassets.com/0c4013a403f45fa413e20e5bb46f66881d05fbb416d4902cf6c1f8091c03a97a/manurueda/dardo"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51010557",
@@ -8814,56 +8914,6 @@
           "wordCount": 12745,
           "title": "The Shapes of Rivers",
           "imageUrl": "https://dominicroye.github.io/shapes-of-rivers/preview.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50626413",
-          "author": "kqr",
-          "description": "Article URL: https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg\nComments URL: https://news.ycombinator.com/item?id=50626413\nPoints: 163\n# Comments: 26",
-          "link": "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
-          "publishedOn": "2026-11-24T10:50:14.000Z",
-          "wordCount": 2096,
-          "title": "Worshipping at the altar of Brendan Gregg",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50625953",
-          "author": "jjjegly",
-          "description": "Article URL: https://www.justafewbugs.xyz/\nComments URL: https://news.ycombinator.com/item?id=50625953\nPoints: 104\n# Comments: 35",
-          "link": "https://www.justafewbugs.xyz/",
-          "publishedOn": "2026-11-24T09:47:59.000Z",
-          "wordCount": 6896,
-          "title": "Just a Few Bugs",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50625654",
-          "author": "simonebrunozzi",
-          "description": "Article URL: https://www.repubblica.it/en/europe/food-travel/2026/11/24/news/carlo_collodi_pinocchio_pellegrino_artusi_italian_literature-425744069/\nComments URL: https://news.ycombinator.com/item?id=50625654\nPoints: 65\n# Comments: 11",
-          "link": "https://www.repubblica.it/en/europe/food-travel/2026/11/24/news/carlo_collodi_pinocchio_pellegrino_artusi_italian_literature-425744069/",
-          "publishedOn": "2026-11-24T09:06:47.000Z",
-          "wordCount": 3016,
-          "title": "Pinocchio at 200: a tale of hunger, greed and Italy's culinary history",
-          "imageUrl": "https://www.repstatic.it/content/nazionale/img/2026/11/23/143904709-a92532a0-5841-45bd-8175-04e69e2ec00f.jpg"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50625384",
-          "author": "farrokhi",
-          "description": "Article URL: https://quad9.net/news/blog/quad9-service-deactivation-in-france/\nComments URL: https://news.ycombinator.com/item?id=50625384\nPoints: 181\n# Comments: 83",
-          "link": "https://quad9.net/news/blog/quad9-service-deactivation-in-france/",
-          "publishedOn": "2026-11-24T08:33:14.000Z",
-          "wordCount": 1976,
-          "title": "Quad9 pulled their DNS service from France",
-          "imageUrl": "/images/cover_c2f081e020.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50625265",
-          "author": "benbreen",
-          "description": "Article URL: https://www.helsinki.fi/en/researchgroups/godel-enigma/research/project-description\nComments URL: https://news.ycombinator.com/item?id=50625265\nPoints: 86\n# Comments: 27",
-          "link": "https://www.helsinki.fi/en/researchgroups/godel-enigma/research/project-description",
-          "publishedOn": "2026-11-24T08:16:02.000Z",
-          "wordCount": 1594,
-          "title": "Gödel Enigma",
-          "imageUrl": "https://www.helsinki.fi/assets/drupal/s3fs-public/styles/og_images/public/migrated-research-group-pages/110873-kurtgodel-12x7-logo.png?itok=ntpC_aQH"
         }
       ]
     }
