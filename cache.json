@@ -6,6 +6,86 @@
       "siteUrl": "https://news.ycombinator.com/",
       "articles": [
         {
+          "id": "https://news.ycombinator.com/item?id=51104927",
+          "author": "leephillips",
+          "description": "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html\nComments URL: https://news.ycombinator.com/item?id=51104927\nPoints: 63\n# Comments: 41",
+          "link": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+          "publishedOn": "2026-12-29T15:20:13.000Z",
+          "wordCount": 431,
+          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51104266",
+          "author": "saretup",
+          "description": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.)\nThe size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output.\nYou can try both models on our website (processes the audio on your own device, no telemetry).\nThis release supports English text-to-speech application in one voice, and can be embedded and run literally anywhere (ESP32-C3, Raspberry Pi, Low-End Smartphones, Wearables, Toys, Browsers, Home Appliances, Alarms, Intercoms, Medical Devices etc). No GPU required. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days!\nWe'd love your feedback. We started working on this as a fun experiment wondering if we can get a tiny neural TTS model working on an ESP-8266, we were impressed ourselves by the quality of output we can get out of such a tiny sized model, and kept going full steam ahead!\nGithub: https://github.com/kantiai/kanti-tts\nHugging Face: https://huggingface.co/kantiml/kanti-tiny\nComments URL: https://news.ycombinator.com/item?id=51104266\nPoints: 75\n# Comments: 31",
+          "link": "https://kantiai.com/",
+          "publishedOn": "2026-12-29T14:34:56.000Z",
+          "wordCount": 2526,
+          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+          "imageUrl": "https://kantiai.com/og-image.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51104148",
+          "author": "mudil",
+          "description": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101\nComments URL: https://news.ycombinator.com/item?id=51104148\nPoints: 202\n# Comments: 83",
+          "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "publishedOn": "2026-12-29T14:26:54.000Z",
+          "wordCount": 342,
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "imageUrl": null
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51104011",
+          "author": "acossta",
+          "description": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nComments URL: https://news.ycombinator.com/item?id=51104011\nPoints: 544\n# Comments: 298",
+          "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "publishedOn": "2026-12-29T14:16:35.000Z",
+          "wordCount": 4426,
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51103319",
+          "author": "hedgehog0",
+          "description": "Article URL: https://github.com/constantterm/gln/tree/main\nComments URL: https://news.ycombinator.com/item?id=51103319\nPoints: 133\n# Comments: 15",
+          "link": "https://github.com/constantterm/gln/tree/main",
+          "publishedOn": "2026-12-29T13:22:29.000Z",
+          "wordCount": 425,
+          "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+          "imageUrl": "https://opengraph.githubassets.com/3876f5451edc433904b90dfbed1b0903424373e4e99774825638aa604b576f78/constantterm/gln"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51102198",
+          "author": "g0xA52A2A",
+          "description": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html\nComments URL: https://news.ycombinator.com/item?id=51102198\nPoints: 436\n# Comments: 234",
+          "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "publishedOn": "2026-12-29T11:37:46.000Z",
+          "wordCount": 5293,
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51101985",
+          "author": "frabjoused",
+          "description": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\nComments URL: https://news.ycombinator.com/item?id=51101985\nPoints: 376\n# Comments: 139",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "publishedOn": "2026-12-29T11:12:53.000Z",
+          "wordCount": 3677,
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51101836",
+          "author": "vincengomes",
+          "description": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html\nComments URL: https://news.ycombinator.com/item?id=51101836\nPoints: 191\n# Comments: 45",
+          "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+          "publishedOn": "2026-12-29T10:54:19.000Z",
+          "wordCount": null,
+          "title": "Those times the US military tried to shoot down the planet Venus",
+          "imageUrl": null
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51099356",
           "author": "frostbyte64",
           "description": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123\nComments URL: https://news.ycombinator.com/item?id=51099356\nPoints: 55\n# Comments: 10",
@@ -24,6 +104,16 @@
           "wordCount": 9370,
           "title": "Every \"rogue AI\" incident was prompted to go rogue",
           "imageUrl": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51098599",
+          "author": "zdw",
+          "description": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/\nComments URL: https://news.ycombinator.com/item?id=51098599\nPoints: 172\n# Comments: 75",
+          "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+          "publishedOn": "2026-12-29T03:48:08.000Z",
+          "wordCount": 4467,
+          "title": "Gratitude in the Time of Private Equity",
+          "imageUrl": "https://i0.wp.com/zeldman.com/wp-content/uploads/z-red-1260x675-social-image.png?fit=1200%2C675&quality=57&ssl=1"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51097527",
@@ -236,6 +326,16 @@
           "imageUrl": "https://www.qbasically.com/og.png"
         },
         {
+          "id": "https://news.ycombinator.com/item?id=51087520",
+          "author": "shuss",
+          "description": "Article URL: https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/\nComments URL: https://news.ycombinator.com/item?id=51087520\nPoints: 69\n# Comments: 18",
+          "link": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+          "publishedOn": "2026-12-28T13:47:54.000Z",
+          "wordCount": 3744,
+          "title": "ESPC386: An ESP32-Powered PC Emulator",
+          "imageUrl": "https://unixism.net/wp-content/uploads/2026/12/image-2.png"
+        },
+        {
           "id": "https://news.ycombinator.com/item?id=51087429",
           "author": "hellcow",
           "description": "Article URL: https://www.openssh.org/releasenotes.html\nComments URL: https://news.ycombinator.com/item?id=51087429\nPoints: 211\n# Comments: 34",
@@ -314,6 +414,16 @@
           "wordCount": 1111,
           "title": "I Give Up on Games",
           "imageUrl": "https://ivysly.com/theme/images/card.png"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51085018",
+          "author": "Diraan",
+          "description": "Article URL: https://iamtechartist.com/medical-imaging/\nComments URL: https://news.ycombinator.com/item?id=51085018\nPoints: 87\n# Comments: 42",
+          "link": "https://iamtechartist.com/medical-imaging/",
+          "publishedOn": "2026-12-28T10:18:12.000Z",
+          "wordCount": 2429,
+          "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+          "imageUrl": "https://i0.wp.com/iamtechartist.com/wp-content/uploads/2026/12/medical-imaging-og.jpg?fit=1200%2C630&ssl=1"
         },
         {
           "id": "https://news.ycombinator.com/item?id=51084462",
@@ -644,6 +754,16 @@
           "wordCount": 1826,
           "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "imageUrl": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg"
+        },
+        {
+          "id": "https://news.ycombinator.com/item?id=51071582",
+          "author": "jaypatelani",
+          "description": "Article URL: https://yespress.io/netbsd\nComments URL: https://news.ycombinator.com/item?id=51071582\nPoints: 148\n# Comments: 81",
+          "link": "https://yespress.io/netbsd",
+          "publishedOn": "2026-12-27T08:02:30.000Z",
+          "wordCount": null,
+          "title": "NetBSD: The operating system that refuses to retire",
+          "imageUrl": null
         },
         {
           "id": "https://news.ycombinator.com/item?id=51071146",
@@ -9174,126 +9294,6 @@
           "wordCount": 2754,
           "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
           "imageUrl": "https://opengraph.githubassets.com/05875f63b4d373f2c7f409066195362b1c0f219334347e1533e85ca1992d4d21/0xSufi/fieldforge"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50695539",
-          "author": "multifasciatus",
-          "description": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/\nComments URL: https://news.ycombinator.com/item?id=50695539\nPoints: 134\n# Comments: 62",
-          "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-          "publishedOn": "2026-11-30T03:49:48.000Z",
-          "wordCount": 1002,
-          "title": "Sudoku's Hidden Rule",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50694650",
-          "author": "umerf",
-          "description": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech\nComments URL: https://news.ycombinator.com/item?id=50694650\nPoints: 63\n# Comments: 10",
-          "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-          "publishedOn": "2026-11-30T01:40:11.000Z",
-          "wordCount": 276,
-          "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-          "imageUrl": "https://www.umr.io/static/images/avatar.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50694426",
-          "author": "ComputedCamp995",
-          "description": "Article URL: https://arxiv.org/abs/2611.33896\nComments URL: https://news.ycombinator.com/item?id=50694426\nPoints: 91\n# Comments: 14",
-          "link": "https://arxiv.org/abs/2611.33896",
-          "publishedOn": "2026-11-30T01:08:47.000Z",
-          "wordCount": 652,
-          "title": "Looped Models are Fast Multi-Token Predictors",
-          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50694304",
-          "author": "extasetoi12",
-          "description": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\nComments URL: https://news.ycombinator.com/item?id=50694304\nPoints: 155\n# Comments: 76",
-          "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-          "publishedOn": "2026-11-30T00:53:27.000Z",
-          "wordCount": null,
-          "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50693701",
-          "author": "illidan1000",
-          "description": "Article URL: https://health.clevelandclinic.org/ozempic-babies\nComments URL: https://news.ycombinator.com/item?id=50693701\nPoints: 142\n# Comments: 95",
-          "link": "https://health.clevelandclinic.org/ozempic-babies",
-          "publishedOn": "2026-11-29T23:42:42.000Z",
-          "wordCount": 8527,
-          "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-          "imageUrl": "https://assets.clevelandclinic.org/transform/LargeFeatureImage/a23c6b88-48f1-45f8-a640-0939de0581e2/holding-pregnancy-stick-1214650159"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50693649",
-          "author": "nhatcher",
-          "description": "https://www.scientificamerican.com/article/amateur-astronome...\nComments URL: https://news.ycombinator.com/item?id=50693649\nPoints: 305\n# Comments: 127",
-          "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-          "publishedOn": "2026-11-29T23:39:37.000Z",
-          "wordCount": 1151,
-          "title": "Claude and I found a dwarf planet candidate",
-          "imageUrl": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50693623",
-          "author": "hackthemack",
-          "description": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/\nComments URL: https://news.ycombinator.com/item?id=50693623\nPoints: 83\n# Comments: 22",
-          "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-          "publishedOn": "2026-11-29T23:36:54.000Z",
-          "wordCount": 6685,
-          "title": "Cyanobacterium can adapt to simulated Martian conditions",
-          "imageUrl": "https://bioengineer.org/wp-content/uploads/2026/11/stackrss-featured-28282.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50693617",
-          "author": "ingve",
-          "description": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/\nComments URL: https://news.ycombinator.com/item?id=50693617\nPoints: 135\n# Comments: 55",
-          "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-          "publishedOn": "2026-11-29T23:36:19.000Z",
-          "wordCount": 3342,
-          "title": "Self-hosted software development factory",
-          "imageUrl": "https://kudmitry.com/articles/self-hosted-software-development-factory/cover.png"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50693569",
-          "author": "mfiguiere",
-          "description": "Article URL: https://radar.cloudflare.com/post-quantum\nComments URL: https://news.ycombinator.com/item?id=50693569\nPoints: 216\n# Comments: 95",
-          "link": "https://radar.cloudflare.com/post-quantum",
-          "publishedOn": "2026-11-29T23:31:48.000Z",
-          "wordCount": null,
-          "title": "Post-quantum encryption adoption",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50693315",
-          "author": "ondas",
-          "description": "Article URL: https://bannedfromgoogle.com/\nComments URL: https://news.ycombinator.com/item?id=50693315\nPoints: 65\n# Comments: 27",
-          "link": "https://bannedfromgoogle.com/",
-          "publishedOn": "2026-11-29T23:02:27.000Z",
-          "wordCount": 458,
-          "title": "Banned from Google?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50692780",
-          "author": "pseudolus",
-          "description": "Article URL: https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops\nComments URL: https://news.ycombinator.com/item?id=50692780\nPoints: 84\n# Comments: 41",
-          "link": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
-          "publishedOn": "2026-11-29T22:06:00.000Z",
-          "wordCount": 2565,
-          "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
-          "imageUrl": "https://futurism.com/wp-content/uploads/2026/11/ice-flock.jpg?quality=85&w=1200"
-        },
-        {
-          "id": "https://news.ycombinator.com/item?id=50692564",
-          "author": "nettlin",
-          "description": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3\nComments URL: https://news.ycombinator.com/item?id=50692564\nPoints: 206\n# Comments: 113",
-          "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-          "publishedOn": "2026-11-29T21:46:02.000Z",
-          "wordCount": 705,
-          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-          "imageUrl": "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
         }
       ]
     }

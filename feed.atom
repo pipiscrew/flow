@@ -2,10 +2,120 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pipiscrew.github.io/flow/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-29T07:58:53.749Z</updated>
+    <updated>2026-12-29T16:26:12.668Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://pipiscrew.github.io/flow/index.html"/>
     <link rel="self" href="https://pipiscrew.github.io/flow/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Be careful, you cannot trust vibe coded projects even if they are open source]]></title>
+        <id>https://news.ycombinator.com/item?id=51104927</id>
+        <link href="https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html"/>
+        <updated>2026-12-29T15:20:13.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html
+Comments URL: https://news.ycombinator.com/item?id=51104927
+Points: 63
+# Comments: 41]]></summary>
+        <author>
+            <name>leephillips</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model]]></title>
+        <id>https://news.ycombinator.com/item?id=51104266</id>
+        <link href="https://kantiai.com/"/>
+        <updated>2026-12-29T14:34:56.000Z</updated>
+        <summary type="html"><![CDATA[Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.)
+The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output.
+You can try both models on our website (processes the audio on your own device, no telemetry).
+This release supports English text-to-speech application in one voice, and can be embedded and run literally anywhere (ESP32-C3, Raspberry Pi, Low-End Smartphones, Wearables, Toys, Browsers, Home Appliances, Alarms, Intercoms, Medical Devices etc). No GPU required. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days!
+We'd love your feedback. We started working on this as a fun experiment wondering if we can get a tiny neural TTS model working on an ESP-8266, we were impressed ourselves by the quality of output we can get out of such a tiny sized model, and kept going full steam ahead!
+Github: https://github.com/kantiai/kanti-tts
+Hugging Face: https://huggingface.co/kantiml/kanti-tiny
+Comments URL: https://news.ycombinator.com/item?id=51104266
+Points: 75
+# Comments: 31]]></summary>
+        <author>
+            <name>saretup</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I'm starting to feel like I need a lawyer present when talking to Claude]]></title>
+        <id>https://news.ycombinator.com/item?id=51104148</id>
+        <link href="https://twitter.com/dennisivy11/status/2137618379943084101"/>
+        <updated>2026-12-29T14:26:54.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://twitter.com/dennisivy11/status/2137618379943084101
+Comments URL: https://news.ycombinator.com/item?id=51104148
+Points: 202
+# Comments: 83]]></summary>
+        <author>
+            <name>mudil</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google says attacker copied Gemini 4 Hydrogen and Carbon code]]></title>
+        <id>https://news.ycombinator.com/item?id=51104011</id>
+        <link href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"/>
+        <updated>2026-12-29T14:16:35.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+Comments URL: https://news.ycombinator.com/item?id=51104011
+Points: 544
+# Comments: 298]]></summary>
+        <author>
+            <name>acossta</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.]]></title>
+        <id>https://news.ycombinator.com/item?id=51103319</id>
+        <link href="https://github.com/constantterm/gln/tree/main"/>
+        <updated>2026-12-29T13:22:29.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://github.com/constantterm/gln/tree/main
+Comments URL: https://news.ycombinator.com/item?id=51103319
+Points: 133
+# Comments: 15]]></summary>
+        <author>
+            <name>hedgehog0</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sony updates PlayStation privacy policy with AI rules users can't opt out of]]></title>
+        <id>https://news.ycombinator.com/item?id=51102198</id>
+        <link href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"/>
+        <updated>2026-12-29T11:37:46.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
+Comments URL: https://news.ycombinator.com/item?id=51102198
+Points: 436
+# Comments: 234]]></summary>
+        <author>
+            <name>g0xA52A2A</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic removes Claude feature that silently scanned your devices]]></title>
+        <id>https://news.ycombinator.com/item?id=51101985</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"/>
+        <updated>2026-12-29T11:12:53.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+Comments URL: https://news.ycombinator.com/item?id=51101985
+Points: 376
+# Comments: 139]]></summary>
+        <author>
+            <name>frabjoused</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Those times the US military tried to shoot down the planet Venus]]></title>
+        <id>https://news.ycombinator.com/item?id=51101836</id>
+        <link href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"/>
+        <updated>2026-12-29T10:54:19.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html
+Comments URL: https://news.ycombinator.com/item?id=51101836
+Points: 191
+# Comments: 45]]></summary>
+        <author>
+            <name>vincengomes</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[rm -rf /usr (2011)]]></title>
         <id>https://news.ycombinator.com/item?id=51099356</id>
@@ -30,6 +140,19 @@ Points: 279
 # Comments: 140]]></summary>
         <author>
             <name>razorbeamz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gratitude in the Time of Private Equity]]></title>
+        <id>https://news.ycombinator.com/item?id=51098599</id>
+        <link href="https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/"/>
+        <updated>2026-12-29T03:48:08.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/
+Comments URL: https://news.ycombinator.com/item?id=51098599
+Points: 172
+# Comments: 75]]></summary>
+        <author>
+            <name>zdw</name>
         </author>
     </entry>
     <entry>
@@ -312,6 +435,19 @@ Points: 209
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[ESPC386: An ESP32-Powered PC Emulator]]></title>
+        <id>https://news.ycombinator.com/item?id=51087520</id>
+        <link href="https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/"/>
+        <updated>2026-12-28T13:47:54.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/
+Comments URL: https://news.ycombinator.com/item?id=51087520
+Points: 69
+# Comments: 18]]></summary>
+        <author>
+            <name>shuss</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[OpenSSH 10.7 Released]]></title>
         <id>https://news.ycombinator.com/item?id=51087429</id>
         <link href="https://www.openssh.org/releasenotes.html"/>
@@ -413,6 +549,19 @@ Points: 329
 # Comments: 304]]></summary>
         <author>
             <name>Fraterkes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work]]></title>
+        <id>https://news.ycombinator.com/item?id=51085018</id>
+        <link href="https://iamtechartist.com/medical-imaging/"/>
+        <updated>2026-12-28T10:18:12.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://iamtechartist.com/medical-imaging/
+Comments URL: https://news.ycombinator.com/item?id=51085018
+Points: 87
+# Comments: 42]]></summary>
+        <author>
+            <name>Diraan</name>
         </author>
     </entry>
     <entry>
@@ -851,6 +1000,19 @@ Points: 237
 # Comments: 160]]></summary>
         <author>
             <name>DeepLogin</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NetBSD: The operating system that refuses to retire]]></title>
+        <id>https://news.ycombinator.com/item?id=51071582</id>
+        <link href="https://yespress.io/netbsd"/>
+        <updated>2026-12-27T08:02:30.000Z</updated>
+        <summary type="html"><![CDATA[Article URL: https://yespress.io/netbsd
+Comments URL: https://news.ycombinator.com/item?id=51071582
+Points: 148
+# Comments: 81]]></summary>
+        <author>
+            <name>jaypatelani</name>
         </author>
     </entry>
     <entry>
@@ -12168,162 +12330,6 @@ Points: 78
 # Comments: 12]]></summary>
         <author>
             <name>binyu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sudoku's Hidden Rule]]></title>
-        <id>https://news.ycombinator.com/item?id=50695539</id>
-        <link href="https://cyrusjavan.com/posts/solving-with-uniqueness/"/>
-        <updated>2026-11-30T03:49:48.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/
-Comments URL: https://news.ycombinator.com/item?id=50695539
-Points: 134
-# Comments: 62]]></summary>
-        <author>
-            <name>multifasciatus</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lessons from Charlie Munger's Harvard School Commencement Speech]]></title>
-        <id>https://news.ycombinator.com/item?id=50694650</id>
-        <link href="https://www.umr.io/blog/charlie-munger-harvard-speech"/>
-        <updated>2026-11-30T01:40:11.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech
-Comments URL: https://news.ycombinator.com/item?id=50694650
-Points: 63
-# Comments: 10]]></summary>
-        <author>
-            <name>umerf</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Looped Models are Fast Multi-Token Predictors]]></title>
-        <id>https://news.ycombinator.com/item?id=50694426</id>
-        <link href="https://arxiv.org/abs/2611.33896"/>
-        <updated>2026-11-30T01:08:47.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://arxiv.org/abs/2611.33896
-Comments URL: https://news.ycombinator.com/item?id=50694426
-Points: 91
-# Comments: 14]]></summary>
-        <author>
-            <name>ComputedCamp995</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4]]></title>
-        <id>https://news.ycombinator.com/item?id=50694304</id>
-        <link href="https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"/>
-        <updated>2026-11-30T00:53:27.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4
-Comments URL: https://news.ycombinator.com/item?id=50694304
-Points: 155
-# Comments: 76]]></summary>
-        <author>
-            <name>extasetoi12</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ozempic indirectly boosts fertility, causing surprise pregnancies]]></title>
-        <id>https://news.ycombinator.com/item?id=50693701</id>
-        <link href="https://health.clevelandclinic.org/ozempic-babies"/>
-        <updated>2026-11-29T23:42:42.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://health.clevelandclinic.org/ozempic-babies
-Comments URL: https://news.ycombinator.com/item?id=50693701
-Points: 142
-# Comments: 95]]></summary>
-        <author>
-            <name>illidan1000</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude and I found a dwarf planet candidate]]></title>
-        <id>https://news.ycombinator.com/item?id=50693649</id>
-        <link href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"/>
-        <updated>2026-11-29T23:39:37.000Z</updated>
-        <summary type="html"><![CDATA[https://www.scientificamerican.com/article/amateur-astronome...
-Comments URL: https://news.ycombinator.com/item?id=50693649
-Points: 305
-# Comments: 127]]></summary>
-        <author>
-            <name>nhatcher</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cyanobacterium can adapt to simulated Martian conditions]]></title>
-        <id>https://news.ycombinator.com/item?id=50693623</id>
-        <link href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"/>
-        <updated>2026-11-29T23:36:54.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/
-Comments URL: https://news.ycombinator.com/item?id=50693623
-Points: 83
-# Comments: 22]]></summary>
-        <author>
-            <name>hackthemack</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Self-hosted software development factory]]></title>
-        <id>https://news.ycombinator.com/item?id=50693617</id>
-        <link href="https://kudmitry.com/articles/self-hosted-software-development-factory/"/>
-        <updated>2026-11-29T23:36:19.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/
-Comments URL: https://news.ycombinator.com/item?id=50693617
-Points: 135
-# Comments: 55]]></summary>
-        <author>
-            <name>ingve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Post-quantum encryption adoption]]></title>
-        <id>https://news.ycombinator.com/item?id=50693569</id>
-        <link href="https://radar.cloudflare.com/post-quantum"/>
-        <updated>2026-11-29T23:31:48.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://radar.cloudflare.com/post-quantum
-Comments URL: https://news.ycombinator.com/item?id=50693569
-Points: 216
-# Comments: 95]]></summary>
-        <author>
-            <name>mfiguiere</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Banned from Google?]]></title>
-        <id>https://news.ycombinator.com/item?id=50693315</id>
-        <link href="https://bannedfromgoogle.com/"/>
-        <updated>2026-11-29T23:02:27.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://bannedfromgoogle.com/
-Comments URL: https://news.ycombinator.com/item?id=50693315
-Points: 65
-# Comments: 27]]></summary>
-        <author>
-            <name>ondas</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants]]></title>
-        <id>https://news.ycombinator.com/item?id=50692780</id>
-        <link href="https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops"/>
-        <updated>2026-11-29T22:06:00.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops
-Comments URL: https://news.ycombinator.com/item?id=50692780
-Points: 84
-# Comments: 41]]></summary>
-        <author>
-            <name>pseudolus</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[MIT cryptography workshop had a panel on "Understanding the Anthropic results"]]></title>
-        <id>https://news.ycombinator.com/item?id=50692564</id>
-        <link href="https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"/>
-        <updated>2026-11-29T21:46:02.000Z</updated>
-        <summary type="html"><![CDATA[Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3
-Comments URL: https://news.ycombinator.com/item?id=50692564
-Points: 206
-# Comments: 113]]></summary>
-        <author>
-            <name>nettlin</name>
         </author>
     </entry>
 </feed>
